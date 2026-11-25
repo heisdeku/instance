@@ -1,4 +1,4 @@
-import type {Design} from '../src/core'
+import type {Design} from '../src/core/types'
 
 export const cardGrid: Design = {
   version: 1,

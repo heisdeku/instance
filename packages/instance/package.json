@@ -6,9 +6,15 @@
   "license": "MIT",
   "sideEffects": false,
   "exports": {
-    ".": "./src/studio/index.ts",
-    "./react": "./src/react/index.ts",
-    "./core": "./src/core/index.ts"
+    ".": "./src/studio/index.tsx",
+    "./react": "./src/react/InstanceBlock.tsx",
+    "./react/projection": "./src/react/projection.ts",
+    "./core/css": "./src/core/css.ts",
+    "./core/parse": "./src/core/parse.ts",
+    "./core/sample": "./src/core/sample.ts",
+    "./core/tokens": "./src/core/tokens.ts",
+    "./core/tree": "./src/core/tree.ts",
+    "./core/types": "./src/core/types.ts"
   },
   "scripts": {
     "test": "vitest run",

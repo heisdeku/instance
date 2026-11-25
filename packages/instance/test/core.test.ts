@@ -1,5 +1,8 @@
 import {describe, expect, it} from 'vitest'
-import {compileCss, createNode, emptyDesign, findNode, insertNode, moveNode, parseDesign, removeNode, scopeFor, tokensFromThemeCss} from '../src/core'
+import {compileCss, scopeFor} from '../src/core/css'
+import {parseDesign} from '../src/core/parse'
+import {tokensFromThemeCss} from '../src/core/tokens'
+import {createNode, emptyDesign, findNode, insertNode, moveNode, removeNode} from '../src/core/tree'
 import {cardGrid} from './fixtures'
 
 describe('parseDesign', () => {

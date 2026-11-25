@@ -1,6 +1,6 @@
 import {renderToStaticMarkup} from 'react-dom/server'
 import {describe, expect, it} from 'vitest'
-import {InstanceBlock, type InstanceBlockData} from '../src/react'
+import {InstanceBlock, type InstanceBlockData} from '../src/react/InstanceBlock'
 import {cardGrid} from './fixtures'
 
 const block = (overrides: Partial<InstanceBlockData> = {}): InstanceBlockData => ({
