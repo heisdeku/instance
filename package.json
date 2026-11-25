@@ -1,0 +1,12 @@
+{
+  "name": "instance-monorepo",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.8.0",
+  "scripts": {
+    "dev:studio": "pnpm --filter instance-demo-studio dev",
+    "dev:web": "pnpm --filter instance-demo-web dev",
+    "test": "pnpm --filter instance test",
+    "typecheck": "pnpm -r typecheck"
+  }
+}

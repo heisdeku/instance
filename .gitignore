@@ -1,0 +1,9 @@
+node_modules
+dist
+.next
+.sanity
+*.tsbuildinfo
+.env*
+!.env.example
+test-results
+playwright-report

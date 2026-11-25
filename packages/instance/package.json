@@ -1,0 +1,49 @@
+{
+  "name": "instance",
+  "version": "0.1.0",
+  "description": "A visual block builder for Sanity page builders: build blocks in the Studio, review them, ship them without a deploy.",
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/studio/index.ts",
+    "./react": "./src/react/index.ts",
+    "./core": "./src/core/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "@portabletext/react": "^8.0.1",
+    "zod": "^4.6.7"
+  },
+  "peerDependencies": {
+    "@sanity/icons": "^5",
+    "@sanity/ui": "^4",
+    "react": "^19",
+    "sanity": "^6",
+    "styled-components": "^6"
+  },
+  "peerDependenciesMeta": {
+    "@sanity/icons": {"optional": true},
+    "@sanity/ui": {"optional": true},
+    "sanity": {"optional": true},
+    "styled-components": {"optional": true}
+  },
+  "devDependencies": {
+    "@sanity/icons": "^5.4.0",
+    "@sanity/ui": "^4.4.12",
+    "@types/react": "^19.3.1",
+    "@types/react-dom": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^6.25.0",
+    "styled-components": "^6.7.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.1"
+  }
+}
