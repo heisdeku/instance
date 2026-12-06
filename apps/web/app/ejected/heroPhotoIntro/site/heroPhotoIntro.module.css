@@ -1,0 +1,82 @@
+.heroPhotoIntro {
+  container-type: inline-size;
+}
+:where(.heroPhotoIntro, .heroPhotoIntro *) {
+  box-sizing: border-box;
+}
+:where(.heroPhotoIntro img) {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+:where(.heroPhotoIntro :is(h1, h2, h3, h4, h5, h6, p, ul)) {
+  margin: 0;
+}
+:where(.heroPhotoIntro a) {
+  color: inherit;
+}
+:where(.heroPhotoIntro .instance-text-fill) {
+  display: inline-block;
+  background-color: currentColor;
+  mask: var(--instance-mask) center / contain no-repeat;
+}
+:where(.heroPhotoIntro .instance-rating) {
+  display: inline-grid;
+  vertical-align: middle;
+}
+:where(.heroPhotoIntro .instance-rating > span) {
+  grid-area: 1 / 1;
+  display: flex;
+  gap: inherit;
+  overflow: hidden;
+  white-space: nowrap;
+}
+:where(.heroPhotoIntro .instance-rating > span:first-child) {
+  opacity: 0.3;
+}
+.heroPhotoIntro-s0jldg16 {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing, 0.25rem) * 4);
+  padding-top: calc(var(--spacing, 0.25rem) * 12);
+  padding-right: calc(var(--spacing, 0.25rem) * 4);
+  padding-bottom: calc(var(--spacing, 0.25rem) * 12);
+  padding-left: calc(var(--spacing, 0.25rem) * 4);
+}
+.heroPhotoIntro-ysyps1u8 {
+  width: 100%;
+}
+.heroPhotoIntro-ms0i2dkp {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing, 0.25rem) * 3);
+}
+.heroPhotoIntro-rpwertsj {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  align-self: flex-start;
+  border-radius: 6px;
+  background-color: #111111;
+  padding-top: calc(var(--spacing, 0.25rem) * 3);
+  padding-right: calc(var(--spacing, 0.25rem) * 5);
+  padding-bottom: calc(var(--spacing, 0.25rem) * 3);
+  padding-left: calc(var(--spacing, 0.25rem) * 5);
+  color: #ffffff;
+}
+.heroPhotoIntro-rpwertsj[data-variant="outline"] {
+  background-color: var(--color-accent, #0f766e);
+}
+.heroPhotoIntro-gtd97enn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  align-self: flex-start;
+  border-radius: 6px;
+  background-color: #111111;
+  padding-top: calc(var(--spacing, 0.25rem) * 3);
+  padding-right: calc(var(--spacing, 0.25rem) * 5);
+  padding-bottom: calc(var(--spacing, 0.25rem) * 3);
+  padding-left: calc(var(--spacing, 0.25rem) * 5);
+  color: #ffffff;
+}

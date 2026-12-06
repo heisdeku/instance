@@ -1,6 +1,5 @@
 import type {NextConfig} from 'next'
 
-// `instance` ships TypeScript source from the workspace during development.
-const config: NextConfig = {transpilePackages: ['instance']}
+const config: NextConfig = {}
 
 export default config

@@ -6,16 +6,20 @@
     "dev": "next dev --port 3000",
     "build": "next build",
     "start": "next start --port 3000",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "e2e": "playwright test"
   },
   "dependencies": {
+    "@instance/fields": "workspace:*",
     "@sanity/client": "^8.17.0",
     "instance": "workspace:*",
     "next": "^16.4.6",
+    "next-sanity": "^13.5.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@playwright/test": "1.65.1",
     "@types/node": "^24",
     "@types/react": "^19.3.1",
     "@types/react-dom": "^19.3.0",

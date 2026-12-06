@@ -1,0 +1,809 @@
+{
+  "version": 1,
+  "root": {
+    "id": "b15",
+    "name": "Hero A",
+    "type": "box",
+    "tag": "section",
+    "style": {
+      "base": {
+        "position": {
+          "kind": "raw",
+          "value": "relative"
+        },
+        "overflow": {
+          "kind": "raw",
+          "value": "hidden"
+        },
+        "display": {
+          "kind": "raw",
+          "value": "flex"
+        },
+        "flexDirection": {
+          "kind": "raw",
+          "value": "column"
+        },
+        "justifyContent": {
+          "kind": "raw",
+          "value": "flex-end"
+        },
+        "minHeight": {
+          "kind": "raw",
+          "value": "640px"
+        },
+        "paddingTop": {
+          "kind": "raw",
+          "value": "96px"
+        },
+        "paddingBottom": {
+          "kind": "raw",
+          "value": "40px"
+        },
+        "paddingLeft": {
+          "kind": "raw",
+          "value": "24px"
+        },
+        "paddingRight": {
+          "kind": "raw",
+          "value": "24px"
+        },
+        "color": {
+          "kind": "raw",
+          "value": "#f6f1ea"
+        },
+        "fontFamily": {
+          "kind": "raw",
+          "value": "Jost, sans-serif"
+        }
+      },
+      "md": {
+        "paddingLeft": {
+          "kind": "raw",
+          "value": "48px"
+        },
+        "paddingRight": {
+          "kind": "raw",
+          "value": "48px"
+        }
+      },
+      "lg": {
+        "minHeight": {
+          "kind": "raw",
+          "value": "920px"
+        },
+        "paddingBottom": {
+          "kind": "raw",
+          "value": "56px"
+        },
+        "paddingLeft": {
+          "kind": "raw",
+          "value": "max(64px, 12.5cqw)"
+        },
+        "paddingRight": {
+          "kind": "raw",
+          "value": "max(64px, 12.5cqw)"
+        }
+      }
+    },
+    "children": [
+      {
+        "id": "i1",
+        "name": "Background photo",
+        "type": "image",
+        "image": {
+          "kind": "slot",
+          "slot": "heroImage"
+        },
+        "style": {
+          "base": {
+            "position": {
+              "kind": "raw",
+              "value": "absolute"
+            },
+            "inset": {
+              "kind": "raw",
+              "value": "0"
+            },
+            "width": {
+              "kind": "raw",
+              "value": "100%"
+            },
+            "height": {
+              "kind": "raw",
+              "value": "100%"
+            },
+            "maxWidth": {
+              "kind": "raw",
+              "value": "none"
+            },
+            "objectFit": {
+              "kind": "raw",
+              "value": "cover"
+            }
+          }
+        }
+      },
+      {
+        "id": "b2",
+        "name": "Overlay",
+        "type": "box",
+        "tag": "div",
+        "style": {
+          "base": {
+            "position": {
+              "kind": "raw",
+              "value": "absolute"
+            },
+            "inset": {
+              "kind": "raw",
+              "value": "0"
+            },
+            "backgroundColor": {
+              "kind": "raw",
+              "value": "rgba(31, 26, 23, 0.45)"
+            }
+          }
+        },
+        "children": []
+      },
+      {
+        "id": "b14",
+        "name": "Content",
+        "type": "box",
+        "tag": "div",
+        "style": {
+          "base": {
+            "position": {
+              "kind": "raw",
+              "value": "relative"
+            },
+            "display": {
+              "kind": "raw",
+              "value": "flex"
+            },
+            "flexDirection": {
+              "kind": "raw",
+              "value": "column"
+            },
+            "gap": {
+              "kind": "raw",
+              "value": "24px"
+            }
+          },
+          "lg": {
+            "gap": {
+              "kind": "raw",
+              "value": "32px"
+            }
+          }
+        },
+        "children": [
+          {
+            "id": "t3",
+            "name": "Eyebrow",
+            "type": "text",
+            "text": {
+              "kind": "slot",
+              "slot": "eyebrow"
+            },
+            "style": {
+              "base": {
+                "fontSize": {
+                  "kind": "raw",
+                  "value": "12px"
+                },
+                "fontWeight": {
+                  "kind": "raw",
+                  "value": "500"
+                },
+                "lineHeight": {
+                  "kind": "raw",
+                  "value": "1.5"
+                },
+                "letterSpacing": {
+                  "kind": "raw",
+                  "value": "0.14em"
+                },
+                "textTransform": {
+                  "kind": "raw",
+                  "value": "uppercase"
+                }
+              },
+              "md": {
+                "fontSize": {
+                  "kind": "raw",
+                  "value": "14px"
+                }
+              }
+            }
+          },
+          {
+            "id": "h4",
+            "name": "Heading",
+            "type": "heading",
+            "level": 1,
+            "text": {
+              "kind": "slot",
+              "slot": "heading"
+            },
+            "style": {
+              "base": {
+                "fontFamily": {
+                  "kind": "raw",
+                  "value": "Belleza, serif"
+                },
+                "fontWeight": {
+                  "kind": "raw",
+                  "value": "400"
+                },
+                "fontSize": {
+                  "kind": "raw",
+                  "value": "48px"
+                },
+                "lineHeight": {
+                  "kind": "raw",
+                  "value": "1.1"
+                },
+                "letterSpacing": {
+                  "kind": "raw",
+                  "value": "-0.01em"
+                },
+                "maxWidth": {
+                  "kind": "raw",
+                  "value": "1000px"
+                }
+              },
+              "md": {
+                "fontSize": {
+                  "kind": "raw",
+                  "value": "72px"
+                }
+              },
+              "lg": {
+                "fontSize": {
+                  "kind": "raw",
+                  "value": "88px"
+                }
+              }
+            }
+          },
+          {
+            "id": "b9",
+            "name": "Intro and actions",
+            "type": "box",
+            "tag": "div",
+            "style": {
+              "base": {
+                "display": {
+                  "kind": "raw",
+                  "value": "flex"
+                },
+                "flexDirection": {
+                  "kind": "raw",
+                  "value": "column"
+                },
+                "alignItems": {
+                  "kind": "raw",
+                  "value": "flex-start"
+                },
+                "gap": {
+                  "kind": "raw",
+                  "value": "28px"
+                }
+              },
+              "lg": {
+                "flexDirection": {
+                  "kind": "raw",
+                  "value": "row"
+                },
+                "alignItems": {
+                  "kind": "raw",
+                  "value": "flex-end"
+                },
+                "justifyContent": {
+                  "kind": "raw",
+                  "value": "space-between"
+                },
+                "gap": {
+                  "kind": "raw",
+                  "value": "32px"
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "t5",
+                "name": "Intro",
+                "type": "text",
+                "text": {
+                  "kind": "slot",
+                  "slot": "intro"
+                },
+                "style": {
+                  "base": {
+                    "fontSize": {
+                      "kind": "raw",
+                      "value": "18px"
+                    },
+                    "lineHeight": {
+                      "kind": "raw",
+                      "value": "1.5"
+                    },
+                    "maxWidth": {
+                      "kind": "raw",
+                      "value": "560px"
+                    }
+                  },
+                  "lg": {
+                    "fontSize": {
+                      "kind": "raw",
+                      "value": "20px"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "b8",
+                "name": "Actions",
+                "type": "box",
+                "tag": "div",
+                "style": {
+                  "base": {
+                    "display": {
+                      "kind": "raw",
+                      "value": "flex"
+                    },
+                    "flexWrap": {
+                      "kind": "raw",
+                      "value": "wrap"
+                    },
+                    "alignItems": {
+                      "kind": "raw",
+                      "value": "center"
+                    },
+                    "gap": {
+                      "kind": "raw",
+                      "value": "24px"
+                    }
+                  },
+                  "lg": {
+                    "gap": {
+                      "kind": "raw",
+                      "value": "32px"
+                    },
+                    "flexWrap": {
+                      "kind": "raw",
+                      "value": "nowrap"
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "id": "c6",
+                    "name": "Primary button",
+                    "type": "button",
+                    "link": {
+                      "kind": "slot",
+                      "slot": "primaryCta"
+                    },
+                    "style": {
+                      "base": {
+                        "display": {
+                          "kind": "raw",
+                          "value": "inline-flex"
+                        },
+                        "alignItems": {
+                          "kind": "raw",
+                          "value": "center"
+                        },
+                        "justifyContent": {
+                          "kind": "raw",
+                          "value": "center"
+                        },
+                        "paddingTop": {
+                          "kind": "raw",
+                          "value": "18px"
+                        },
+                        "paddingBottom": {
+                          "kind": "raw",
+                          "value": "18px"
+                        },
+                        "paddingLeft": {
+                          "kind": "raw",
+                          "value": "32px"
+                        },
+                        "paddingRight": {
+                          "kind": "raw",
+                          "value": "32px"
+                        },
+                        "backgroundColor": {
+                          "kind": "raw",
+                          "value": "#f6f1ea"
+                        },
+                        "color": {
+                          "kind": "raw",
+                          "value": "#1f1a17"
+                        },
+                        "fontSize": {
+                          "kind": "raw",
+                          "value": "14px"
+                        },
+                        "fontWeight": {
+                          "kind": "raw",
+                          "value": "500"
+                        },
+                        "lineHeight": {
+                          "kind": "raw",
+                          "value": "1.2"
+                        },
+                        "letterSpacing": {
+                          "kind": "raw",
+                          "value": "0.1em"
+                        },
+                        "textTransform": {
+                          "kind": "raw",
+                          "value": "uppercase"
+                        },
+                        "textDecoration": {
+                          "kind": "raw",
+                          "value": "none"
+                        },
+                        "whiteSpace": {
+                          "kind": "raw",
+                          "value": "nowrap"
+                        }
+                      }
+                    },
+                    "variants": []
+                  },
+                  {
+                    "id": "c7",
+                    "name": "Text link",
+                    "type": "button",
+                    "link": {
+                      "kind": "slot",
+                      "slot": "secondaryCta"
+                    },
+                    "style": {
+                      "base": {
+                        "display": {
+                          "kind": "raw",
+                          "value": "inline-flex"
+                        },
+                        "alignItems": {
+                          "kind": "raw",
+                          "value": "center"
+                        },
+                        "gap": {
+                          "kind": "raw",
+                          "value": "10px"
+                        },
+                        "paddingBottom": {
+                          "kind": "raw",
+                          "value": "6px"
+                        },
+                        "borderWidth": {
+                          "kind": "raw",
+                          "value": "0 0 1px"
+                        },
+                        "borderStyle": {
+                          "kind": "raw",
+                          "value": "solid"
+                        },
+                        "borderColor": {
+                          "kind": "raw",
+                          "value": "#f6f1ea"
+                        },
+                        "fontSize": {
+                          "kind": "raw",
+                          "value": "14px"
+                        },
+                        "fontWeight": {
+                          "kind": "raw",
+                          "value": "500"
+                        },
+                        "lineHeight": {
+                          "kind": "raw",
+                          "value": "1.2"
+                        },
+                        "letterSpacing": {
+                          "kind": "raw",
+                          "value": "0.1em"
+                        },
+                        "textTransform": {
+                          "kind": "raw",
+                          "value": "uppercase"
+                        },
+                        "textDecoration": {
+                          "kind": "raw",
+                          "value": "none"
+                        },
+                        "whiteSpace": {
+                          "kind": "raw",
+                          "value": "nowrap"
+                        }
+                      }
+                    },
+                    "icon": {
+                      "kind": "set",
+                      "name": "arrowRight"
+                    },
+                    "variants": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "b13",
+            "name": "Press strip",
+            "type": "box",
+            "tag": "div",
+            "style": {
+              "base": {
+                "display": {
+                  "kind": "raw",
+                  "value": "flex"
+                },
+                "flexDirection": {
+                  "kind": "raw",
+                  "value": "column"
+                },
+                "alignItems": {
+                  "kind": "raw",
+                  "value": "flex-start"
+                },
+                "gap": {
+                  "kind": "raw",
+                  "value": "20px"
+                },
+                "paddingTop": {
+                  "kind": "raw",
+                  "value": "24px"
+                },
+                "borderWidth": {
+                  "kind": "raw",
+                  "value": "1px 0 0"
+                },
+                "borderStyle": {
+                  "kind": "raw",
+                  "value": "solid"
+                },
+                "borderColor": {
+                  "kind": "raw",
+                  "value": "#d8ccbe"
+                }
+              },
+              "lg": {
+                "flexDirection": {
+                  "kind": "raw",
+                  "value": "row"
+                },
+                "alignItems": {
+                  "kind": "raw",
+                  "value": "center"
+                },
+                "gap": {
+                  "kind": "raw",
+                  "value": "56px"
+                },
+                "paddingTop": {
+                  "kind": "raw",
+                  "value": "32px"
+                }
+              }
+            },
+            "children": [
+              {
+                "id": "t10",
+                "name": "Press label",
+                "type": "text",
+                "text": {
+                  "kind": "slot",
+                  "slot": "pressLabel"
+                },
+                "style": {
+                  "base": {
+                    "fontSize": {
+                      "kind": "raw",
+                      "value": "12px"
+                    },
+                    "fontWeight": {
+                      "kind": "raw",
+                      "value": "500"
+                    },
+                    "lineHeight": {
+                      "kind": "raw",
+                      "value": "1.5"
+                    },
+                    "letterSpacing": {
+                      "kind": "raw",
+                      "value": "0.14em"
+                    },
+                    "textTransform": {
+                      "kind": "raw",
+                      "value": "uppercase"
+                    },
+                    "opacity": {
+                      "kind": "raw",
+                      "value": "0.8"
+                    },
+                    "whiteSpace": {
+                      "kind": "raw",
+                      "value": "nowrap"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "r12",
+                "name": "Logos",
+                "type": "repeater",
+                "slot": "pressLogos",
+                "tag": "div",
+                "style": {
+                  "base": {
+                    "display": {
+                      "kind": "raw",
+                      "value": "flex"
+                    },
+                    "flexWrap": {
+                      "kind": "raw",
+                      "value": "wrap"
+                    },
+                    "alignItems": {
+                      "kind": "raw",
+                      "value": "center"
+                    },
+                    "gap": {
+                      "kind": "raw",
+                      "value": "24px 32px"
+                    },
+                    "width": {
+                      "kind": "raw",
+                      "value": "100%"
+                    }
+                  },
+                  "lg": {
+                    "flex": {
+                      "kind": "raw",
+                      "value": "1"
+                    },
+                    "justifyContent": {
+                      "kind": "raw",
+                      "value": "space-between"
+                    },
+                    "flexWrap": {
+                      "kind": "raw",
+                      "value": "nowrap"
+                    },
+                    "gap": {
+                      "kind": "raw",
+                      "value": "32px"
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "id": "i11",
+                    "name": "Logo",
+                    "type": "image",
+                    "image": {
+                      "kind": "slot",
+                      "slot": "logo"
+                    },
+                    "style": {
+                      "base": {
+                        "height": {
+                          "kind": "raw",
+                          "value": "24px"
+                        },
+                        "width": {
+                          "kind": "raw",
+                          "value": "auto"
+                        },
+                        "maxWidth": {
+                          "kind": "raw",
+                          "value": "140px"
+                        },
+                        "objectFit": {
+                          "kind": "raw",
+                          "value": "contain"
+                        },
+                        "filter": {
+                          "kind": "raw",
+                          "value": "brightness(0) invert(1)"
+                        },
+                        "opacity": {
+                          "kind": "raw",
+                          "value": "0.9"
+                        }
+                      },
+                      "lg": {
+                        "height": {
+                          "kind": "raw",
+                          "value": "32px"
+                        },
+                        "maxWidth": {
+                          "kind": "raw",
+                          "value": "220px"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "slots": [
+    {
+      "name": "eyebrow",
+      "title": "Eyebrow",
+      "kind": "string",
+      "required": false,
+      "_key": "eyebrow"
+    },
+    {
+      "name": "heading",
+      "title": "Heading",
+      "kind": "string",
+      "required": true,
+      "_key": "heading"
+    },
+    {
+      "name": "intro",
+      "title": "Intro",
+      "kind": "text",
+      "required": false,
+      "_key": "intro"
+    },
+    {
+      "name": "primaryCta",
+      "title": "Primary button",
+      "kind": "link",
+      "required": false,
+      "_key": "primaryCta"
+    },
+    {
+      "name": "secondaryCta",
+      "title": "Text link",
+      "kind": "link",
+      "required": false,
+      "_key": "secondaryCta"
+    },
+    {
+      "name": "heroImage",
+      "title": "Background photo",
+      "kind": "image",
+      "required": true,
+      "_key": "heroImage"
+    },
+    {
+      "name": "pressLabel",
+      "title": "Press label",
+      "kind": "string",
+      "required": false,
+      "_key": "pressLabel"
+    },
+    {
+      "name": "pressLogos",
+      "title": "Press logos",
+      "kind": "list",
+      "required": false,
+      "itemSlots": [
+        {
+          "name": "logo",
+          "title": "Logo",
+          "kind": "image",
+          "required": true,
+          "_key": "logo"
+        }
+      ],
+      "_key": "pressLogos"
+    }
+  ]
+}

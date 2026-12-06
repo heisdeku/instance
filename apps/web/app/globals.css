@@ -1,39 +1,6 @@
-/* The demo site defines the same variables the Studio reads from theme.css as tokens. */
-:root {
-  --color-ink: #14161a;
-  --color-paper: #ffffff;
-  --color-muted: #5b6270;
-  --color-accent: #0f766e;
-  --color-accent-soft: #ccfbf1;
-  --color-line: #e5e7eb;
-  --spacing-2: 0.5rem;
-  --spacing-4: 1rem;
-  --spacing-6: 1.5rem;
-  --spacing-8: 2rem;
-  --spacing-12: 3rem;
-  --spacing-16: 4rem;
-  --container-prose: 40rem;
-  --container-page: 72rem;
-  --font-sans: ui-sans-serif, system-ui, sans-serif;
-  --font-serif: Georgia, 'Times New Roman', serif;
-  --text-sm: 0.875rem;
-  --text-base: 1rem;
-  --text-lg: 1.125rem;
-  --text-2xl: 1.5rem;
-  --text-4xl: 2.25rem;
-  --text-6xl: 3.75rem;
-  --font-weight-regular: 400;
-  --font-weight-semibold: 600;
-  --font-weight-bold: 700;
-  --leading-tight: 1.15;
-  --leading-normal: 1.5;
-  --radius-sm: 6px;
-  --radius-lg: 16px;
-  --shadow-card: 0 1px 3px rgb(0 0 0 / 0.12);
-}
 body {
   margin: 0;
-  font-family: var(--font-sans);
-  color: var(--color-ink);
-  background: var(--color-paper);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  color: #14161a;
+  background: #ffffff;
 }

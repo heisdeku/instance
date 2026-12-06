@@ -1,17 +1,20 @@
 packages:
   - packages/*
   - apps/*
+allowBuilds:
+  "@parcel/watcher": false
+  esbuild: true
 minimumReleaseAgeExclude:
-  - '@sanity/access-ui@6.25.0'
-  - '@sanity/cli-build@7.5.1'
-  - '@sanity/cli@8.34.0'
-  - '@sanity/diff@6.25.0'
-  - '@sanity/mutator@6.25.0'
-  - '@sanity/schema@6.25.0'
-  - '@sanity/types@6.25.0'
-  - '@sanity/util@6.25.0'
-  - '@sanity/validation@6.25.0'
-  - '@sanity/workbench-cli@2.19.1'
-  - '@types/react@19.3.1'
+  - "@sanity/access-ui@6.25.0"
+  - "@sanity/cli-build@7.5.1"
+  - "@sanity/cli@8.34.0"
+  - "@sanity/diff@6.25.0"
+  - "@sanity/mutator@6.25.0"
+  - "@sanity/schema@6.25.0"
+  - "@sanity/types@6.25.0"
+  - "@sanity/util@6.25.0"
+  - "@sanity/validation@6.25.0"
+  - "@sanity/workbench-cli@2.19.1"
+  - "@types/react@19.3.1"
   - sanity@6.25.0
   - styled-components@6.7.0

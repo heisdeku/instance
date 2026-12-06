@@ -1,0 +1,26 @@
+name: React Doctor
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  react-doctor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Changed lines add no warnings or errors
+        if: github.event_name == 'pull_request'
+        run: pnpm run doctor:changed --base origin/${{ github.base_ref }}
+      - name: Whole codebase has no errors
+        if: github.event_name == 'push'
+        run: pnpm run doctor

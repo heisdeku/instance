@@ -1,0 +1,6 @@
+{
+  "projects": ["packages/instance", "packages/fields", "apps/studio", "apps/web"],
+  "noScore": true,
+  "supplyChain": {"enabled": false},
+  "blocking": "error"
+}

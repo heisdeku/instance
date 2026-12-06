@@ -1,0 +1,62 @@
+{
+  "name": "@instance/fields",
+  "version": "0.1.0",
+  "description": "Shared Sanity fields for Instance: headings, rich text presets, links, CTAs, images, media, embeds and SEO.",
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch src",
+    "prepare": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@portabletext/react": "^8.0.1"
+  },
+  "peerDependencies": {
+    "@sanity/icons": "^5.4.0",
+    "@sanity/ui": "^4.4.12",
+    "react": "^19",
+    "sanity": "^6"
+  },
+  "peerDependenciesMeta": {
+    "sanity": {
+      "optional": true
+    },
+    "@sanity/ui": {
+      "optional": true
+    },
+    "@sanity/icons": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@sanity/icons": "^5.4.0",
+    "@sanity/ui": "^4.4.12",
+    "@types/react": "^19.3.1",
+    "@types/react-dom": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^6.25.0",
+    "styled-components": "^6.1.15",
+    "tsup": "^9.0.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.1"
+  }
+}

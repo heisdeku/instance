@@ -5,50 +5,85 @@
   "type": "module",
   "license": "MIT",
   "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "bin": {
+    "instance": "./dist/cli.js"
+  },
   "exports": {
-    ".": "./src/studio/index.tsx",
-    "./react": "./src/react/InstanceBlock.tsx",
-    "./react/projection": "./src/react/projection.ts",
-    "./core/css": "./src/core/css.ts",
-    "./core/parse": "./src/core/parse.ts",
-    "./core/sample": "./src/core/sample.ts",
-    "./core/tokens": "./src/core/tokens.ts",
-    "./core/tree": "./src/core/tree.ts",
-    "./core/types": "./src/core/types.ts"
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./instance-block": {
+      "types": "./dist/instance-block.d.ts",
+      "default": "./dist/instance-block.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "default": "./dist/react.js"
+    },
+    "./react-runtime": {
+      "types": "./dist/react-runtime.d.ts",
+      "default": "./dist/react-runtime.js"
+    },
+    "./react/projection": {
+      "types": "./dist/react-projection.d.ts",
+      "default": "./dist/react-projection.js"
+    },
+    "./react/preview": {
+      "types": "./dist/react-preview.d.ts",
+      "default": "./dist/react-preview.js"
+    },
+    "./core/tokens-from-theme-css": {
+      "types": "./dist/tokens-from-theme-css.d.ts",
+      "default": "./dist/tokens-from-theme-css.js"
+    },
+    "./package.json": "./package.json"
   },
   "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch src",
+    "prepare": "tsup",
     "test": "vitest run",
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
+    "@base-ui/react": "1.9.0",
     "@dnd-kit/core": "^6.3.1",
     "@dnd-kit/sortable": "^10.0.0",
     "@dnd-kit/utilities": "^3.2.2",
-    "@portabletext/react": "^8.0.1",
-    "zod": "^4.6.7"
+    "@instance/fields": "workspace:*",
+    "@sanity/icons": "^5.4.0",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "reicon-react": "1.2.6",
+    "tailwind-merge": "3.3.1",
+    "tailwindcss": "4.3.5",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.0"
   },
   "peerDependencies": {
-    "@sanity/icons": "^5",
-    "@sanity/ui": "^4",
+    "@sanity/ui": "^4.4.12",
     "react": "^19",
-    "sanity": "^6",
-    "styled-components": "^6"
+    "react-dom": "^19",
+    "sanity": "^6"
   },
   "peerDependenciesMeta": {
-    "@sanity/icons": {"optional": true},
-    "@sanity/ui": {"optional": true},
-    "sanity": {"optional": true},
-    "styled-components": {"optional": true}
+    "sanity": {
+      "optional": true
+    }
   },
   "devDependencies": {
-    "@sanity/icons": "^5.4.0",
     "@sanity/ui": "^4.4.12",
+    "@tailwindcss/cli": "^4.3.5",
     "@types/react": "^19.3.1",
     "@types/react-dom": "^19.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "sanity": "^6.25.0",
-    "styled-components": "^6.7.0",
+    "tsup": "^9.0.0",
     "typescript": "^5.9.3",
     "vitest": "^5.1.1"
   }

@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import {PAGES_QUERY, client} from './sanity'
+import {client, PAGES_QUERY} from './sanity'
 
 export const dynamic = 'force-dynamic'
 

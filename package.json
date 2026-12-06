@@ -4,9 +4,25 @@
   "type": "module",
   "packageManager": "pnpm@11.8.0",
   "scripts": {
-    "dev:studio": "pnpm --filter instance-demo-studio dev",
-    "dev:web": "pnpm --filter instance-demo-web dev",
-    "test": "pnpm --filter instance test",
-    "typecheck": "pnpm -r typecheck"
-  }
+    "dev": "pnpm --filter instance build && pnpm --parallel --filter instance --filter instance-demo-studio --filter instance-demo-web dev",
+    "dev:studio": "pnpm --filter instance build && pnpm --parallel --filter instance --filter instance-demo-studio dev",
+    "dev:web": "pnpm --filter instance build && pnpm --parallel --filter instance --filter instance-demo-web dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm --filter instance build && pnpm -r typecheck",
+    "lint": "biome check .",
+    "lint:fix": "biome check --write .",
+    "doctor": "react-doctor -y --no-telemetry",
+    "doctor:changed": "react-doctor -y --no-telemetry --scope lines --blocking warning",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.8",
+    "husky": "9.1.7",
+    "react-doctor": "0.9.23"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ]
 }

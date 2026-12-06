@@ -1,17 +1,18 @@
-import type {Design} from '../src/core/types'
+import type {Design} from '#instance/core/types'
 
 export const cardGrid: Design = {
   version: 1,
   slots: [
-    {name: 'heading', title: 'Heading', kind: 'string', required: true},
+    {_key: 'heading', name: 'heading', title: 'Heading', kind: 'string', required: true},
     {
+      _key: 'cards',
       name: 'cards',
       title: 'Cards',
       kind: 'list',
       required: false,
       itemSlots: [
-        {name: 'title', title: 'Title', kind: 'string', required: true},
-        {name: 'photo', title: 'Photo', kind: 'image', required: false},
+        {_key: 'title', name: 'title', title: 'Title', kind: 'string', required: true},
+        {_key: 'photo', name: 'photo', title: 'Photo', kind: 'image', required: false},
       ],
     },
   ],
@@ -20,7 +21,10 @@ export const cardGrid: Design = {
     type: 'box',
     tag: 'section',
     style: {
-      base: {paddingTop: {kind: 'token', group: 'space', token: '8'}, color: {kind: 'raw', value: '#222'}},
+      base: {
+        paddingTop: {kind: 'token', group: 'space', token: '8', value: '2rem', cssVar: '--spacing-8'},
+        color: {kind: 'raw', value: '#222'},
+      },
       md: {paddingTop: {kind: 'raw', value: '64px'}},
     },
     children: [
@@ -30,7 +34,10 @@ export const cardGrid: Design = {
         type: 'repeater',
         slot: 'cards',
         tag: 'ul',
-        style: {base: {display: {kind: 'raw', value: 'grid'}}, lg: {gridTemplateColumns: {kind: 'raw', value: 'repeat(3, 1fr)'}}},
+        style: {
+          base: {display: {kind: 'raw', value: 'grid'}},
+          lg: {gridTemplateColumns: {kind: 'raw', value: 'repeat(3, 1fr)'}},
+        },
         children: [
           {id: 'ct', type: 'heading', level: 3, text: {kind: 'slot', slot: 'title'}, style: {}},
           {id: 'cp', type: 'image', image: {kind: 'slot', slot: 'photo'}, style: {}},

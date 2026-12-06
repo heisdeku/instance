@@ -1,0 +1,266 @@
+@layer sui, theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@source "..";
+
+@custom-variant data-horizontal (&[data-orientation="horizontal"]);
+@custom-variant data-vertical (&[data-orientation="vertical"]);
+
+@layer base {
+  :is([data-instance-frame] [data-instance-node], [data-instance-frame] [data-instance-node] *) {
+    margin: revert;
+    padding: revert;
+    border: revert;
+    box-sizing: revert;
+  }
+}
+
+@theme {
+  --color-ink: light-dark(#13141b, #f6f6f8);
+  --color-paper: light-dark(#ffffff, #13141b);
+  --color-raised: light-dark(#f6f6f8, #1b1d27);
+  --color-hover: light-dark(#eeeef1, #20232f);
+  --color-active: light-dark(#e3e4e8, #252837);
+  --color-muted: light-dark(#515870, #9499ad);
+  --color-faint: light-dark(#9499ad, #727892);
+  --color-accent: #ff5500;
+  --color-on-accent: #ffffff;
+  --color-accent-soft: light-dark(#fff0e6, #3a1a08);
+  --color-line: light-dark(#e3e4e8, #222533);
+  --color-line-strong: light-dark(#bbbdc9, #383d51);
+  --color-well: light-dark(#f6f6f8, #0b0b0f);
+  --color-canvas: light-dark(#e9eaee, #0e0f14);
+  --color-critical: light-dark(#d92d20, #ff5a6e);
+  --color-critical-soft: light-dark(#fef3f2, #3b1520);
+  --color-caution: light-dark(#b54708, #f5b83d);
+  --color-caution-soft: light-dark(#fffaeb, #3a2c0f);
+  --color-success: light-dark(#067647, #3dd68c);
+  --color-select: light-dark(#0052ff, #3d7aff);
+  --color-component: light-dark(#7c3aed, #a78bfa);
+  --color-margin: #f59e0b;
+  --font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --shadow-menu: 0 12px 32px light-dark(rgb(19 20 27 / 0.14), rgb(0 0 0 / 0.5));
+}
+
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+:is(.instance-popup, .instance-tooltip, .instance-dialog, .instance-toast) {
+  color-scheme: var(--instance-scheme, light dark);
+}
+
+.instance-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line-strong) transparent;
+}
+
+.instance-press {
+  transition: transform 160ms var(--ease-out);
+}
+
+.instance-press:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.instance-popup {
+  transform-origin: var(--transform-origin);
+  transition:
+    opacity 180ms var(--ease-out),
+    transform 180ms var(--ease-out);
+}
+
+.instance-popup[data-starting-style],
+.instance-popup[data-ending-style] {
+  opacity: 0;
+  transform: scale(0.97);
+}
+
+.instance-dialog {
+  transition:
+    opacity 200ms var(--ease-out),
+    transform 200ms var(--ease-out);
+}
+
+.instance-dialog[data-starting-style],
+.instance-dialog[data-ending-style] {
+  opacity: 0;
+  transform: scale(0.97);
+}
+
+.instance-backdrop {
+  transition: opacity 200ms var(--ease-out);
+}
+
+.instance-backdrop[data-starting-style],
+.instance-backdrop[data-ending-style] {
+  opacity: 0;
+}
+
+.instance-tooltip {
+  transform-origin: var(--transform-origin);
+  transition: opacity 125ms var(--ease-out);
+}
+
+.instance-tooltip[data-starting-style],
+.instance-tooltip[data-ending-style] {
+  opacity: 0;
+}
+
+.instance-accordion {
+  height: var(--accordion-panel-height);
+  overflow: hidden;
+  transition:
+    height 200ms var(--ease-out),
+    opacity 200ms var(--ease-out);
+}
+
+.instance-accordion[data-starting-style],
+.instance-accordion[data-ending-style] {
+  height: 0;
+  opacity: 0;
+}
+
+.instance-toast {
+  transition:
+    opacity 200ms var(--ease-out),
+    transform 200ms var(--ease-out);
+}
+
+.instance-toast[data-starting-style],
+.instance-toast[data-ending-style] {
+  opacity: 0;
+  transform: translateY(100%);
+}
+
+.instance-arrow {
+  z-index: 10000;
+  width: 0.625rem;
+  height: 0.625rem;
+  translate: 0 calc(-50% - 2px);
+  rotate: 45deg;
+  border-radius: 2px;
+  background-color: var(--color-paper);
+  fill: var(--color-paper);
+}
+
+.instance-arrow-ink {
+  background-color: var(--color-ink);
+  fill: var(--color-ink);
+}
+
+.instance-arrow[data-side="bottom"] {
+  top: 0.25rem;
+}
+
+.instance-arrow[data-side="top"] {
+  bottom: -0.625rem;
+}
+
+.instance-arrow[data-side="left"],
+.instance-arrow[data-side="inline-start"] {
+  top: 50%;
+  right: -0.25rem;
+  translate: 0 -50%;
+}
+
+.instance-arrow[data-side="right"],
+.instance-arrow[data-side="inline-end"] {
+  top: 50%;
+  left: -0.25rem;
+  translate: 0 -50%;
+}
+
+.instance-reveal {
+  transition: opacity 280ms var(--ease-out);
+}
+
+.instance-reveal > * {
+  transition: transform 320ms var(--ease-out);
+}
+
+@starting-style {
+  .instance-reveal {
+    opacity: 0;
+  }
+
+  .instance-reveal > * {
+    transform: scale(0.98) translateY(8px);
+  }
+}
+
+.instance-reveal[data-closing] {
+  opacity: 0;
+  transition-duration: 180ms;
+}
+
+.instance-reveal[data-closing] > * {
+  transform: scale(0.99);
+  transition-duration: 180ms;
+}
+
+.instance-enter {
+  animation: instance-enter 200ms var(--ease-out);
+}
+
+@keyframes instance-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .instance-press:active:not(:disabled) {
+    transform: scale(0.99);
+  }
+
+  .instance-popup,
+  .instance-dialog,
+  .instance-tooltip {
+    transition-property: opacity;
+  }
+
+  .instance-popup[data-starting-style],
+  .instance-popup[data-ending-style],
+  .instance-dialog[data-starting-style],
+  .instance-dialog[data-ending-style] {
+    transform: none;
+  }
+
+  .instance-enter {
+    animation-duration: 120ms;
+  }
+
+  .instance-reveal > *,
+  .instance-reveal[data-closing] > * {
+    transform: none;
+  }
+
+  .instance-accordion {
+    transition-property: opacity;
+  }
+
+  .instance-accordion[data-starting-style],
+  .instance-accordion[data-ending-style] {
+    height: 0;
+  }
+
+  .instance-toast {
+    transition-property: opacity;
+  }
+
+  .instance-toast[data-starting-style],
+  .instance-toast[data-ending-style] {
+    transform: none;
+  }
+
+  [data-slot="drawer-popup"],
+  [data-slot="drawer-overlay"],
+  [data-slot="drawer-indent"] {
+    transition-duration: 150ms;
+  }
+}
